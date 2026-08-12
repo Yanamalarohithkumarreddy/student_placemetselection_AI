@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NeuralHire AI | Placement Prediction</title>
+
+
+    <!-- =========================
+         MAIN DASHBOARD
+    ========================== -->
+
+    <main>
+
+        <div class="dashboard">
+
+
+            <!-- LEFT SIDE -->
+
+            <section class="hero">
+
+                <div class="system-label">
+                    ◉ AI CAREER INTELLIGENCE
+                </div>
+
+                <h1>
+                    Predict Your
+                    <br>
+                    <span class="cyan">Career</span>
+                    <br>
+                    <span class="purple">Future.</span>
+                </h1>
+
+                <p class="description">
+                    Analyze your academic profile using machine
+                    learning and estimate your placement outcome
+                    with our intelligent prediction engine.
+                </p>
+
+
+                <!-- AI CORE -->
+
+                <div class="ai-core">
+
+                    <div class="core-ring ring1"></div>
+                    <div class="core-ring ring2"></div>
+                    <div class="core-ring ring3"></div>
+
+                    <div class="core"></div>
+
+                </div>
+
+
+                <!-- FEATURES -->
+
+                <div class="features">
+
+                    <div class="feature">
+                        <strong>AI</strong>
+                        <span>POWERED</span>
+                    </div>
+
+                    <div class="feature">
+                        <strong>ML</strong>
+                        <span>MODEL</span>
+                    </div>
+
+                    <div class="feature">
+                        <strong>24/7</strong>
+                        <span>ANALYSIS</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- RIGHT SIDE -->
+
+            <section class="form-card">
+
+                <div class="form-header">
+
+                    <div>
+                        <h2>STUDENT ANALYSIS</h2>
+
+                        <p>
+                            Enter candidate performance metrics
+                        </p>
+                    </div>
+
+                    <div class="model-version">
+                        MODEL v1.0
+                    </div>
+
+                </div>
+
+
+                <form id="predictionForm">
+
+
+                    <!-- APTITUDE -->
+
+                    <div class="input-group">
+
+                        <div class="input-label">
+                            <label>APTITUDE SCORE</label>
+                            <span>01 / 04</span>
+                        </div>
+
+                        <div class="input-box">
+
+                            <span class="icon">◈</span>
+
+                            <input
+                                type="number"
+                                id="aptitude"
+                                placeholder="Enter aptitude score"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TECHNICAL -->
+
+                    <div class="input-group">
+
+                        <div class="input-label">
+                            <label>TECHNICAL SCORE</label>
+                            <span>02 / 04</span>
+                        </div>
+
+                        <div class="input-box">
+
+                            <span class="icon">⌘</span>
+
+                            <input
+                                type="number"
+                                id="technical"
+                                placeholder="Enter technical score"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COMMUNICATION -->
+
+                    <div class="input-group">
+
+                        <div class="input-label">
+                            <label>COMMUNICATION SCORE</label>
+                            <span>03 / 04</span>
+                        </div>
+
+                        <div class="input-box">
+
+                            <span class="icon">◉</span>
+
+                            <input
+                                type="number"
+                                id="communication"
+                                placeholder="Enter communication score"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PROJECTS -->
+
+                    <div class="input-group">
+
+                        <div class="input-label">
+                            <label>PROJECT COUNT</label>
+                            <span>04 / 04</span>
+                        </div>
+
+                        <div class="input-box">
+
+                            <span class="icon">◇</span>
+
+                            <input
+                                type="number"
+                                id="projects"
+                                placeholder="Number of completed projects"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <button type="submit" id="predictButton">
+                        ⚡ INITIALIZE PREDICTION
+                    </button>
+
+                </form>
+
+
+                <!-- RESULT -->
+
+                <div class="result-card" id="resultCard">
+
+                    <div class="scan-line"></div>
+
+                    <div class="result-label">
+                        AI PREDICTION OUTPUT
+                    </div>
+
+                    <h2 id="result"></h2>
+
+                </div>
+
+
+                <div class="footer">
+                    NEURALHIRE INTELLIGENCE SYSTEM • SECURE AI ENGINE
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+</body>
+</html>
+
